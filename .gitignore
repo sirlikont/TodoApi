@@ -1,0 +1,21 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Paketihaldus
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.cache
+
+# Logs
+*.log
+
+# Visual Studio Code
+.vscode/
